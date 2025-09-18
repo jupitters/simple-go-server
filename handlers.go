@@ -11,7 +11,6 @@ func formHandler(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	w.WriteHeader(200)
-	w.Write([]byte("uhuuu"))
 	name := r.FormValue("name")
 	address := r.FormValue("address")
 
@@ -23,5 +22,5 @@ func helloHandler(w http.ResponseWriter, r *http.Request) {
 		http.Error(w, "Method Not Allowed!", 400)
 		return
 	}
-	w.Write([]byte("Hello!!!!!"))
+	fmt.Fprintf(w, "HElllooowww")
 }
