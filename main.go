@@ -9,7 +9,7 @@ import (
 func main() {
 	fmt.Println("HI")
 
-	fileServer := http.FileServer(http.Dir(".static"))
+	fileServer := http.FileServer(http.Dir("./static"))
 	http.Handle("/", fileServer)
 
 	http.HandleFunc("/form", formHandler)
